@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top left, #111827, #020617);
+    color: #e5e7eb;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .container {
+    max-width: 900px;
+    width: 90%;
+    background: rgba(15, 23, 42, 0.85);
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+  }
+  
+  .hero {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  
+  .hero h1 {
+    font-size: 2.4rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  
+  .tagline {
+    margin-top: 8px;
+    font-size: 0.95rem;
+    color: #9ca3af;
+  }
+  
+  section {
+    margin-top: 24px;
+  }
+  
+  section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #60a5fa;
+  }
+  
+  .about p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+  }
+  
+  /* Social icons */
+  
+  .social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+  }
+  
+  .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e5e7eb;
+    text-decoration: none;
+    background: #1f2937;
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .icon i {
+    font-size: 1.1rem;
+  }
+  
+  /* Different colors per platform */
+  
+  .icon.github:hover {
+    background: #0f172a;
+    box-shadow: 0 0 15px rgba(148, 163, 184, 0.6);
+    transform: translateY(-2px);
+  }
+  
+  .icon.linkedin:hover {
+    background: #0a66c2;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.7);
+    transform: translateY(-2px);
+  }
+  
+  .icon.codechef:hover {
+    background: #7c3aed;
+    box-shadow: 0 0 15px rgba(129, 140, 248, 0.7);
+    transform: translateY(-2px);
+  }
+  
+  .icon.twitter:hover {
+    background: #1d9bf0;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.7);
+    transform: translateY(-2px);
+  }
+  
+  /* Responsive tweaks */
+  
+  @media (max-width: 600px) {
+    .hero h1 {
+      font-size: 1.8rem;
+    }
+  
+    .container {
+      padding: 24px;
+    }
+  
+    .social-links {
+      flex-wrap: wrap;
+    }
+  }
